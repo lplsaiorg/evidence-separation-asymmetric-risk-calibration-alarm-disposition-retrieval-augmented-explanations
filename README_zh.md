@@ -1,4 +1,4 @@
-# 可审计的工业告警处置
+# 检索辅助解释下告警处置的证据分离与非对称风险校准
 
 **当前传感器证据决定数值处置，历史案例为解释提供参考。**
 
@@ -12,15 +12,15 @@
   <img src="assets/architecture.png" alt="当前证据进入数值与解释分支，历史案例仅进入解释分支，两个输出通过审计记录关联" width="960">
 </p>
 
-本仓库提供论文 **Auditable Alarm Disposition through Executable Evidence Role Separation and Asymmetric Risk Calibration** 的研究材料，作者为 **Wu Zhang、Tianwu Lei、Luo Xiao 和 Yong Yang**。论文录用或发表状态以正式公开信息为准。
+本仓库提供论文 **Evidence Separation and Asymmetric Risk Calibration for Alarm Disposition with Retrieval-Augmented Explanations** 的研究材料，作者为 **Wu Zhang、Tianwu Lei、Luo Xiao 和 Yong Yang**。论文录用或发表状态以正式公开信息为准。
 
 ## 快速开始
 
 使用 **Python 3.10 及以上版本，仅需标准库**，验证已保存的实验结果：
 
 ```bash
-git clone https://github.com/lplsaiorg/auditable-alarm-disposition.git
-cd auditable-alarm-disposition
+git clone https://github.com/lplsaiorg/evidence-separation-asymmetric-risk-calibration-alarm-disposition-retrieval-augmented-explanations.git
+cd evidence-separation-asymmetric-risk-calibration-alarm-disposition-retrieval-augmented-explanations
 python scripts/verify_saved_results.py
 ```
 

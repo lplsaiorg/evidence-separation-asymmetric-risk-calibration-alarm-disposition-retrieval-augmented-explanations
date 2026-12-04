@@ -1,10 +1,10 @@
 **English** | [简体中文](README_zh.md)
 
-# Auditable Alarm Disposition
+# Evidence Separation and Asymmetric Risk Calibration for Alarm Disposition with Retrieval-Augmented Explanations
 
 **Current sensor evidence determines the disposition. Historical cases support the explanation.**
 
-[![Verification](https://github.com/lplsaiorg/auditable-alarm-disposition/actions/workflows/verify.yml/badge.svg)](https://github.com/lplsaiorg/auditable-alarm-disposition/actions/workflows/verify.yml)
+[![Verification](https://github.com/lplsaiorg/evidence-separation-asymmetric-risk-calibration-alarm-disposition-retrieval-augmented-explanations/actions/workflows/verify.yml/badge.svg)](https://github.com/lplsaiorg/evidence-separation-asymmetric-risk-calibration-alarm-disposition-retrieval-augmented-explanations/actions/workflows/verify.yml)
 ![Python 3.10+](https://img.shields.io/badge/Python-3.10%2B-3776AB)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
@@ -20,15 +20,15 @@ This repository implements an executable boundary between those roles. A frozen 
 
 *Architecture from the accompanying manuscript. History enters the explanation branch; the isolated numerical route depends on current evidence and a frozen policy.*
 
-Research artifacts for **Auditable Alarm Disposition through Executable Evidence Role Separation and Asymmetric Risk Calibration**, by **Wu Zhang, Tianwu Lei, Luo Xiao, and Yong Yang**. This repository accompanies the current manuscript; it does not assert journal acceptance or publication.
+Research artifacts for **Evidence Separation and Asymmetric Risk Calibration for Alarm Disposition with Retrieval-Augmented Explanations**, by **Wu Zhang, Tianwu Lei, Luo Xiao, and Yong Yang**. This repository accompanies the current manuscript; it does not assert journal acceptance or publication.
 
 ## Quick start
 
 Verify the saved paper results with **Python 3.10+ and its standard library only**:
 
 ```bash
-git clone https://github.com/lplsaiorg/auditable-alarm-disposition.git
-cd auditable-alarm-disposition
+git clone https://github.com/lplsaiorg/evidence-separation-asymmetric-risk-calibration-alarm-disposition-retrieval-augmented-explanations.git
+cd evidence-separation-asymmetric-risk-calibration-alarm-disposition-retrieval-augmented-explanations
 python scripts/verify_saved_results.py
 ```
 
@@ -147,14 +147,14 @@ Use GitHub's **Cite this repository** button, or cite the research software:
 ```bibtex
 @software{zhang2026auditable,
   author = {Zhang, Wu and Lei, Tianwu and Xiao, Luo and Yang, Yong},
-  title = {Auditable Alarm Disposition},
+  title = {Evidence Separation and Asymmetric Risk Calibration for Alarm Disposition with Retrieval-Augmented Explanations},
   year = {2026},
   version = {0.1.0},
-  url = {https://github.com/lplsaiorg/auditable-alarm-disposition}
+  url = {https://github.com/lplsaiorg/evidence-separation-asymmetric-risk-calibration-alarm-disposition-retrieval-augmented-explanations}
 }
 ```
 
-Associated manuscript: *Auditable Alarm Disposition through Executable Evidence Role Separation and Asymmetric Risk Calibration*. No publication DOI is asserted here.
+Associated manuscript: *Evidence Separation and Asymmetric Risk Calibration for Alarm Disposition with Retrieval-Augmented Explanations*. No publication DOI is asserted here.
 
 ## License
 

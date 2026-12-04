@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 message: "Please cite this research software and the associated manuscript when using these artifacts."
 type: software
-title: "Auditable Alarm Disposition"
+title: "Evidence Separation and Asymmetric Risk Calibration for Alarm Disposition with Retrieval-Augmented Explanations"
 version: 0.1.0
 date-released: 2026-11-10
 authors:
@@ -13,8 +13,8 @@ authors:
     given-names: Luo
   - family-names: Yang
     given-names: Yong
-repository-code: "https://github.com/lplsaiorg/auditable-alarm-disposition"
-url: "https://github.com/lplsaiorg/auditable-alarm-disposition"
+repository-code: "https://github.com/lplsaiorg/evidence-separation-asymmetric-risk-calibration-alarm-disposition-retrieval-augmented-explanations"
+url: "https://github.com/lplsaiorg/evidence-separation-asymmetric-risk-calibration-alarm-disposition-retrieval-augmented-explanations"
 license: MIT
 abstract: "Research code and saved-result verification for executable evidence role separation and asymmetric risk calibration in industrial alarm disposition."
 keywords:
